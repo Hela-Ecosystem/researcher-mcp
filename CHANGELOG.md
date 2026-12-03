@@ -1,3 +1,8 @@
+## [4.3.5] - 2026-12-03
+
+### Fixed
+- A call to a tool name this cell does not have now returns `isError: true` with `Unknown tool: <name>`. It used to be plain text that callers, including `hela.pipe`, read as success. The `data_export` failure reply and the catch-all `Error:` reply are marked as errors the same way. (ISS-75, `hela-mcp-ecosystem#11`)
+
 ## [4.3.4] - 2026-11-25
 
 ### Fixed
