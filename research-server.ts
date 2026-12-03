@@ -9695,17 +9695,20 @@ Develop and execute a strategic research networking approach to build valuable c
             } catch (error) {
               return {
                 content: [{ type: 'text', text: `Data export failed: ${error instanceof Error ? error.message : 'Unknown error'}` }],
+                isError: true,
               };
             }
 
           default:
             return {
               content: [{ type: 'text', text: `Unknown tool: ${name}` }],
+              isError: true,
             };
         }
       } catch (error) {
         return {
           content: [{ type: 'text', text: `Error: ${error instanceof Error ? error.message : 'Unknown error'}` }],
+          isError: true,
         };
       }
     });
