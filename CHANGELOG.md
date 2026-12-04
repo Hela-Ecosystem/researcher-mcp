@@ -1,3 +1,8 @@
+## [4.3.6] - 2026-12-04
+
+### Security
+- `cross-spawn` 7.0.6 → 7.1.2, a runtime dependency through the MCP SDK (`researcher-mcp#47`).
+
 ## [4.3.5] - 2026-12-03
 
 ### Fixed
